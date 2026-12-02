@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=100000&color=7C83FF&vCenter=true&width=420&height=36&repeat=false&lines=About+Me" alt="About Me"/>
 
-a 4th Year Web and Mobile Application Developer and Designer with a focus on developing and user-centered interface design. I translate requirements into wireframes, high-fidelity prototypes, and production-ready applications, with emphasis on usability, consistency, and clarity.
+I'm a 4th Year Web and Mobile Application Developer and Designer with a focus on developing and user-centered interface design. I translate requirements into wireframes, high-fidelity prototypes, and production-ready applications, with emphasis on usability, consistency, and clarity.
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=100000&color=7C83FF&vCenter=true&width=420&height=36&repeat=false&lines=Connect+with+Me" alt="Connect"/>
 
