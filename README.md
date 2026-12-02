@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=100000&color=7C83FF&vCenter=true&width=420&height=36&repeat=false&lines=About+Me" alt="About Me"/>
 
-Web and Mobile Application Designer and Developer with a focus on user-centered interface design. I translate requirements into wireframes, high-fidelity prototypes, and production-ready applications, with emphasis on usability, consistency, and visual clarity.
+a 4th Year Web and Mobile Application Developer and Designer with a focus on developing and user-centered interface design. I translate requirements into wireframes, high-fidelity prototypes, and production-ready applications, with emphasis on usability, consistency, and clarity.
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=100000&color=7C83FF&vCenter=true&width=420&height=36&repeat=false&lines=Connect+with+Me" alt="Connect"/>
 
@@ -68,6 +68,9 @@ Manuel S. Enverga University Foundation - Lucena City
 | **Sow2Track** | Web and mobile application for sow gestation tracking, designed for small-scale pig farmers. | Figma · React · Flutter |
 | **GadgRents** | iOS gadget-rental application providing a streamlined borrowing workflow. | Figma · Swift · SwiftUI · Xcode |
 | **FelyneBites** | Felyne Bites is an online food ordering platform designed for the MSEUF University Canteen | Figma · Figmamake  |
+| |
+| *Additional Work* |  | |
+| **Publication Designer** | Creating meaningful designs with attention to detail, visual quality, and user experience. Designed: Yearbooks, Posters, & Poster Tarpulin | Canva |
 
 <div align="center">
 
